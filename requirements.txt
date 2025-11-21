@@ -1,0 +1,11 @@
+google-cloud-aiplatform
+google-cloud-storage
+google-cloud-logging
+flask
+gunicorn
+pydantic
+pypdf
+python-dotenv
+fastapi
+uvicorn
+mcp
